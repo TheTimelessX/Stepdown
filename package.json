@@ -1,0 +1,29 @@
+{
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  },
+  "name": "stepdownx",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "undici-types": "^7.16.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheTimelessX/Stepdown.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "files": ["dist"],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TheTimelessX/Stepdown/issues"
+  },
+  "homepage": "https://github.com/TheTimelessX/Stepdown#readme"
+}
